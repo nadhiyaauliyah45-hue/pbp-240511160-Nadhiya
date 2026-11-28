@@ -1,0 +1,13 @@
+Letakkan screenshot ASLI hasil praktikum Anda di folder ini dengan nama persis berikut,
+agar tampil otomatis di bagian "Bukti Pengujian" pada halaman dokumentasi (portal):
+
+  terminal-koneksi.png     (terminal: MongoDB terhubung + Server berjalan)
+  postman-get-all.png      (GET /api/items)
+  postman-get-id.png       (GET /api/items/:id)
+  postman-post.png         (POST /api/items, status 201)
+  postman-put.png          (PUT /api/items/:id)
+  postman-delete.png       (DELETE /api/items/:id)
+  atlas-collection.png     (MongoDB Atlas > Browse Collections > items)
+
+Sebelum memfoto, pastikan password pada connection string TIDAK terlihat.
+Hapus file .txt ini bila tidak diperlukan.
