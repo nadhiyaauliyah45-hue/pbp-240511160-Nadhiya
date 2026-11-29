@@ -25,7 +25,7 @@ const DESCS = {
   6: "REST API sederhana dengan Express.js: endpoint CRUD, validasi, dan status code. Server dijalankan lokal; halaman ini berisi dokumentasi API.",
   7: "Integrasi REST API dengan MongoDB Atlas (Mongoose): data permanen, validasi schema, dan error handling. Halaman ini berisi dokumentasi, demo, dan bukti pengujian."
 };
-const PATHS = { 1: "praktikum/pertemuan-1/hello.html", 2: "praktikum/lkp-2a/index.html", 3: "praktikum/lkp-2b/index.html", 4: "praktikum/lkp-3a/index.html", 5: "praktikum/lpk-3b/dist/index.html", 6: "praktikum/lkp-4a/docs/index.html", 7: "praktikum/lkp-4b/docs/index.html" };
+const PATHS = { 1: "praktikum/pertemuan-1/hello.html", 2: "praktikum/lkp-2a/index.html", 3: "praktikum/lkp-2b/index.html", 4: "praktikum/lkp-3a/index.html", 5: "praktikum/lkp-3b/dist/index.html", 6: "praktikum/lkp-4a/docs/index.html", 7: "praktikum/lkp-4b/docs/index.html" };
 
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
